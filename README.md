@@ -1,6 +1,10 @@
 # Apollo / Alioth N0tHunter Kernel [4.19][AOSP]
 ``
-*NOTE*: N0tHunter-Lite is in preparation. It won't include any NetHunter support and is aimed at users who just want to use my optimizations and modules on their daily driver.
+*NOTE*: 
+Sorry for this long period without updates. I had to mess with RL stuff. I'm back, finally.
+
+- Migration to A16/A17 is in progress.
+- N0tHunter-Lite is in preparation. It won't include any NetHunter support and is aimed at users who just want to use my optimizations.
 ``
 
 - For Kali NetHunter 2025.X
